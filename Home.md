@@ -1,1 +1,1 @@
-Welcome to the the-compendium wiki!
+Welcome to the wiki for _The Compendium_! 
